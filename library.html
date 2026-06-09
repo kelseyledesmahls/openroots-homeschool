@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Library | OpenRoots Homeschool</title>
+  <meta name="description" content="Search and download free, open-source homeschooling resources. Filter by grade level, format, or subject including Math, Science, and Michigan compliance forms.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page-type="library">
+
+  <!-- Accessible Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="OpenRoots Homeschool Home">
+        <span class="logo-icon" aria-hidden="true">🌱</span>
+        <span>OpenRoots</span>
+      </a>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="library.html" class="nav-link active">Curriculum Library</a></li>
+          <li><a href="guides.html" class="nav-link">Parent Guides</a></li>
+          <li><a href="printables.html" class="nav-link">Printables</a></li>
+          <li><a href="spanish.html" class="nav-link">Spanish Resources</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header" aria-labelledby="library-heading">
+    <div class="container">
+      <h1 id="library-heading">Curriculum Library</h1>
+      <p>Search, filter, and instantly download our open-source homeschooling assets, printables, and legal templates.</p>
+    </div>
+  </section>
+
+  <!-- Search & Catalog Grid Layout -->
+  <main class="container section-padding">
+    <div class="catalog-layout">
+      
+      <!-- Sticky Sidebar Filters -->
+      <aside class="filter-bar" aria-label="Filters">
+        <!-- Live Text Search -->
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="text" id="search-input" class="search-input" placeholder="Search resources..." aria-label="Search curriculum library">
+        </div>
+
+        <!-- Grade Filter Group -->
+        <div class="filter-group">
+          <h2 class="filter-title">Grade Levels</h2>
+          <div class="filter-options" role="group" aria-label="Filter by grade level">
+            <button class="filter-btn active" data-filter="grade" data-value="All">All Grades</button>
+            <button class="filter-btn" data-filter="grade" data-value="Kindergarten">Kindergarten</button>
+            <button class="filter-btn" data-filter="grade" data-value="Elementary">Elementary</button>
+            <button class="filter-btn" data-filter="grade" data-value="Middle School">Middle School</button>
+            <button class="filter-btn" data-filter="grade" data-value="All Grades">Multi-Age</button>
+          </div>
+        </div>
+
+        <!-- Subject Filter Group -->
+        <div class="filter-group">
+          <h2 class="filter-title">Subject Areas</h2>
+          <div class="filter-options" role="group" aria-label="Filter by subject area">
+            <button class="filter-btn active" data-filter="subject" data-value="All">All Subjects</button>
+            <button class="filter-btn" data-filter="subject" data-value="Reading & Writing">Reading & Writing</button>
+            <button class="filter-btn" data-filter="subject" data-value="Math">Math</button>
+            <button class="filter-btn" data-filter="subject" data-value="Science">Science</button>
+            <button class="filter-btn" data-filter="subject" data-value="Art & Music">Art & Music</button>
+            <button class="filter-btn" data-filter="subject" data-value="Life Skills">Life Skills</button>
+            <button class="filter-btn" data-filter="subject" data-value="Spanish / Bilingual">Spanish / Bilingual</button>
+            <button class="filter-btn" data-filter="subject" data-value="Michigan-Compliant Homeschool Forms">Michigan Forms</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Dynamic Grid Display -->
+      <section aria-labelledby="results-heading">
+        <h2 id="results-heading" class="sr-only">Resource Results</h2>
+        
+        <!-- Screen reader live region announcer -->
+        <div id="catalog-announcer" class="sr-only" aria-live="polite">Showing all resources.</div>
+        
+        <div class="grid-2" id="catalog-grid">
+          <!-- Dynamically populated by js/main.js -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="color: var(--color-yellow); margin-bottom: 16px;">
+            <span class="logo-icon" style="background-color: var(--color-yellow); color: var(--color-yellow-dark);">🌱</span>
+            <span>OpenRoots</span>
+          </a>
+          <p>Providing families with fully customizable, open-source homeschooling curriculum materials and organizational tools since 2026.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="library.html">Curriculum Library</a></li>
+            <li><a href="guides.html">Parent Guides</a></li>
+            <li><a href="printables.html">Printable Worksheets</a></li>
+            <li><a href="spanish.html">Spanish Curriculum</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact & Support</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">Send a Message</a></li>
+            <li><a href="about.html">About Our Mission</a></li>
+            <li><a href="contact.html#request-section">Request a Resource</a></li>
+            <li>Email: support@openrootshomeschool.org</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div>
+          <p>&copy; 2026 OpenRoots Homeschool. Built for parents, by parents.</p>
+        </div>
+        <div class="footer-bottom-links">
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Licensed under CC BY 4.0</a>
+          <a href="about.html#licensing">Licensing Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

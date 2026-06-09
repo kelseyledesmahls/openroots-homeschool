@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Open-Source Homeschool Resources | OpenRoots Homeschool</title>
+  <meta name="description" content="OpenRoots Homeschool provides free, open-source, downloadable educational resources. Access custom worksheets, daily planners, and Michigan homeschool declaration forms.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page-type="home">
+
+  <!-- Accessible Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="OpenRoots Homeschool Home">
+        <span class="logo-icon" aria-hidden="true">🌱</span>
+        <span>OpenRoots</span>
+      </a>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="library.html" class="nav-link">Curriculum Library</a></li>
+          <li><a href="guides.html" class="nav-link">Parent Guides</a></li>
+          <li><a href="printables.html" class="nav-link">Printables</a></li>
+          <li><a href="spanish.html" class="nav-link">Spanish Resources</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero text-center" aria-labelledby="hero-heading">
+    <div class="container hero-content">
+      <h1 id="hero-heading" class="hero-title">Free Open-Source Homeschool Resources for Every Family</h1>
+      <p class="hero-subtitle">Download, customize, and teach with confidence.</p>
+      <div class="hero-actions">
+        <a href="library.html" class="btn btn-primary">Browse Curriculum</a>
+        <a href="printables.html" class="btn btn-secondary">Download Free Resources</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Intro & Mission Section -->
+  <section class="section-padding container" aria-labelledby="mission-heading">
+    <div class="feature-intro">
+      <div class="text-center" style="margin-bottom: 48px;">
+        <h2 id="mission-heading" style="color: var(--color-sage-dark);">Empowering Parents with Open Education</h2>
+        <p style="max-width: 700px; margin: 16px auto 0; opacity: 0.85;">We believe high-quality educational materials should be freely accessible to everyone. Our materials are licensed under Creative Commons, meaning you are free to download, edit, and share them to fit your child's unique needs.</p>
+      </div>
+
+      <div class="feature-intro-grid">
+        <div class="feature-intro-item">
+          <div class="feature-intro-icon" aria-hidden="true">🔓</div>
+          <h3>100% Free & Open</h3>
+          <p style="margin-top: 12px; font-size: 0.95rem; opacity: 0.9;">No paywalls, subscriptions, or hidden fees. Download PDFs directly or copy Google Docs to edit instantly.</p>
+        </div>
+        <div class="feature-intro-item">
+          <div class="feature-intro-icon" aria-hidden="true">✏️</div>
+          <h3>Fully Customizable</h3>
+          <p style="margin-top: 12px; font-size: 0.95rem; opacity: 0.9;">Every child learns differently. Modify schedules, copywork passages, and planners to suit your family.</p>
+        </div>
+        <div class="feature-intro-item">
+          <div class="feature-intro-icon" aria-hidden="true">📋</div>
+          <h3>Michigan Compliant</h3>
+          <p style="margin-top: 12px; font-size: 0.95rem; opacity: 0.9;">Access legal declaration templates and instruction tracking sheets tailored to Michigan state standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Sections -->
+  <section class="section-padding featured-categories" aria-labelledby="featured-heading">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: 50px;">
+        <h2 id="featured-heading" style="color: var(--color-sage-dark);">Curriculum Library Highlights</h2>
+        <p style="opacity: 0.85; margin-top: 8px;">Explore core curriculum subjects and resources categorized by learning stages.</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 40px;">
+        <!-- Kindergarten -->
+        <article class="category-card">
+          <div class="category-card-icon category-card-k" aria-hidden="true">🎨</div>
+          <h3>Kindergarten</h3>
+          <p style="margin: 12px 0 24px; font-size: 0.95rem; opacity: 0.9;">Alphabet tracing sheets, phonics drills, and simple visual chore charts.</p>
+          <a href="library.html" class="btn btn-secondary btn-sm" onclick="localStorage.setItem('filter_grade', 'Kindergarten')">Explore Early Years</a>
+        </article>
+
+        <!-- Elementary -->
+        <article class="category-card">
+          <div class="category-card-icon category-card-el" aria-hidden="true">📚</div>
+          <h3>Elementary</h3>
+          <p style="margin: 12px 0 24px; font-size: 0.95rem; opacity: 0.9;">Copywork journals, basic math math drills, and nature study guides.</p>
+          <a href="library.html" class="btn btn-secondary btn-sm" onclick="localStorage.setItem('filter_grade', 'Elementary')">Explore Elementary</a>
+        </article>
+
+        <!-- Middle School -->
+        <article class="category-card">
+          <div class="category-card-icon category-card-ms" aria-hidden="true">🔬</div>
+          <h3>Middle School</h3>
+          <p style="margin: 12px 0 24px; font-size: 0.95rem; opacity: 0.9;">Social studies reading, bilingual materials, and scheduling trackers.</p>
+          <a href="library.html" class="btn btn-secondary btn-sm" onclick="localStorage.setItem('filter_grade', 'Middle School')">Explore Middle School</a>
+        </article>
+      </div>
+
+      <div class="grid-2" style="max-width: 800px; margin: 0 auto;">
+        <!-- Special Needs Supports -->
+        <article class="category-card">
+          <div class="category-card-icon category-card-sn" aria-hidden="true">🧩</div>
+          <h3>Special Needs Supports</h3>
+          <p style="margin: 12px 0 24px; font-size: 0.95rem; opacity: 0.9;">Visual schedules, repetition layouts, and high-readability printables.</p>
+          <a href="printables.html" class="btn btn-secondary btn-sm">Get Visual Planners</a>
+        </article>
+
+        <!-- Spanish & Bilingual Resources -->
+        <article class="category-card">
+          <div class="category-card-icon category-card-bi" aria-hidden="true">🌎</div>
+          <h3>Spanish & Bilingual Resources</h3>
+          <p style="margin: 12px 0 24px; font-size: 0.95rem; opacity: 0.9;">Vocabulary cards, reading passages, and Argentine history modules.</p>
+          <a href="spanish.html" class="btn btn-secondary btn-sm">Explore Bilingual</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section-padding testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: 50px;">
+        <h2 id="testimonials-heading" style="color: var(--color-sage-dark);">What Homeschooling Parents Say</h2>
+        <p style="opacity: 0.85; margin-top: 8px;">Real feedback from families using OpenRoots resources daily.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="testimonial-card">
+          <p class="testimonial-text">"The Michigan-compliant forms were a lifesaver. I had no idea how to file my declaration of intent, but the editable template made it take less than five minutes."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div class="testimonial-meta">
+              <h4>Sarah M.</h4>
+              <p>Grand Rapids, MI</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <p class="testimonial-text">"I love that everything is on Google Docs. I can make a copy, change the reading passages to match my son's interests, and print them out instantly."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">J</div>
+            <div class="testimonial-meta">
+              <h4>Javier R.</h4>
+              <p>Detroit, MI</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <p class="testimonial-text">"Finding bilingual Argentine history resources for my middle-schooler was nearly impossible before OpenRoots. The vocabulary cards are gorgeous too!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div class="testimonial-meta">
+              <h4>Elena G.</h4>
+              <p>Ann Arbor, MI</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="color: var(--color-yellow); margin-bottom: 16px;">
+            <span class="logo-icon" style="background-color: var(--color-yellow); color: var(--color-yellow-dark);">🌱</span>
+            <span>OpenRoots</span>
+          </a>
+          <p>Providing families with fully customizable, open-source homeschooling curriculum materials and organizational tools since 2026.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="library.html">Curriculum Library</a></li>
+            <li><a href="guides.html">Parent Guides</a></li>
+            <li><a href="printables.html">Printable Worksheets</a></li>
+            <li><a href="spanish.html">Spanish Curriculum</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact & Support</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">Send a Message</a></li>
+            <li><a href="about.html">About Our Mission</a></li>
+            <li><a href="contact.html#request-section">Request a Resource</a></li>
+            <li>Email: support@openrootshomeschool.org</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div>
+          <p>&copy; 2026 OpenRoots Homeschool. Built for parents, by parents.</p>
+        </div>
+        <div class="footer-bottom-links">
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Licensed under CC BY 4.0</a>
+          <a href="about.html#licensing">Licensing Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

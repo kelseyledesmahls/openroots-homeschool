@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Printable Worksheets | OpenRoots Homeschool</title>
+  <meta name="description" content="Download free printable worksheets for handwriting, sight words, math drills, science observation sheets, weekly planners, and chore charts.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page-type="printables">
+
+  <!-- Accessible Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="OpenRoots Homeschool Home">
+        <span class="logo-icon" aria-hidden="true">🌱</span>
+        <span>OpenRoots</span>
+      </a>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="library.html" class="nav-link">Curriculum Library</a></li>
+          <li><a href="guides.html" class="nav-link">Parent Guides</a></li>
+          <li><a href="printables.html" class="nav-link active">Printables</a></li>
+          <li><a href="spanish.html" class="nav-link">Spanish Resources</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header" aria-labelledby="printables-heading">
+    <div class="container">
+      <h1 id="printables-heading">Printable Worksheets</h1>
+      <p>Printable templates designed for clean printing. Includes handwriting practice, alphabet tracers, math drills, weekly schedules, and chore routines.</p>
+    </div>
+  </section>
+
+  <!-- Search & Catalog Grid Layout -->
+  <main class="container section-padding">
+    <div class="catalog-layout">
+      
+      <!-- Sticky Sidebar Filters -->
+      <aside class="filter-bar" aria-label="Filters">
+        <!-- Live Text Search -->
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="text" id="search-input" class="search-input" placeholder="Search worksheets..." aria-label="Search printable worksheets">
+        </div>
+
+        <!-- Grade Filter Group -->
+        <div class="filter-group">
+          <h2 class="filter-title">Filter by Grade</h2>
+          <div class="filter-options" role="group" aria-label="Filter by grade level">
+            <button class="filter-btn active" data-filter="grade" data-value="All">All Grades</button>
+            <button class="filter-btn" data-filter="grade" data-value="Kindergarten">Kindergarten</button>
+            <button class="filter-btn" data-filter="grade" data-value="Elementary">Elementary</button>
+            <button class="filter-btn" data-filter="grade" data-value="Middle School">Middle School</button>
+          </div>
+        </div>
+
+        <!-- Quick Tips for Printing -->
+        <div class="filter-group" style="margin-top: 32px; border-top: 1px solid var(--color-border); padding-top: 20px;">
+          <h2 class="filter-title" style="font-size: 0.8rem; color: #64748B;">Printing Tips</h2>
+          <p style="font-size: 0.8rem; color: #64748B; line-height: 1.4; margin-top: 8px;">All worksheets are designed in high contrast grayscale to conserve ink. Choose "Fit to Page" in your print settings for perfect layout alignment.</p>
+        </div>
+      </aside>
+
+      <!-- Dynamic Grid Display -->
+      <section aria-labelledby="results-heading">
+        <h2 id="results-heading" class="sr-only">Worksheets Grid</h2>
+        
+        <!-- Screen reader live region announcer -->
+        <div id="catalog-announcer" class="sr-only" aria-live="polite">Showing all worksheets.</div>
+        
+        <div class="grid-2" id="catalog-grid">
+          <!-- Dynamically populated by js/main.js -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="color: var(--color-yellow); margin-bottom: 16px;">
+            <span class="logo-icon" style="background-color: var(--color-yellow); color: var(--color-yellow-dark);">🌱</span>
+            <span>OpenRoots</span>
+          </a>
+          <p>Providing families with fully customizable, open-source homeschooling curriculum materials and organizational tools since 2026.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="library.html">Curriculum Library</a></li>
+            <li><a href="guides.html">Parent Guides</a></li>
+            <li><a href="printables.html">Printable Worksheets</a></li>
+            <li><a href="spanish.html">Spanish Curriculum</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact & Support</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">Send a Message</a></li>
+            <li><a href="about.html">About Our Mission</a></li>
+            <li><a href="contact.html#request-section">Request a Resource</a></li>
+            <li>Email: support@openrootshomeschool.org</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div>
+          <p>&copy; 2026 OpenRoots Homeschool. Built for parents, by parents.</p>
+        </div>
+        <div class="footer-bottom-links">
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Licensed under CC BY 4.0</a>
+          <a href="about.html#licensing">Licensing Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
